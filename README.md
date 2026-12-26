@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'M currently pursuing my btech from chitkara university Punjab<br>I'M  passionate about UX design and Solving real world problems<br>
+I'M currently pursuing my btech from chitkara university Punjab<br>I'M  passionate about UX design and creating cool things i see online<br>
 
 
 ## 🌐 Socials:
